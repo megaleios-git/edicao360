@@ -119,8 +119,12 @@ fi
 
 # ---- bibliotecas do motor de animação + navegador do render ----
 if node_ok; then
-  if [ -d "$SKILL/motor/node_modules/remotion" ]; then
+  desatualizado=0
+  [ -d "$SKILL/motor/node_modules/remotion" ] && [ "$SKILL/motor/package-lock.json" -nt "$SKILL/motor/node_modules/.package-lock.json" ] && desatualizado=1
+  if [ -d "$SKILL/motor/node_modules/remotion" ] && [ $desatualizado -eq 0 ]; then
     ok "Bibliotecas do motor de animação"
+  elif [ $desatualizado -eq 1 ] && [ $INSTALAR -eq 0 ]; then
+    falta "Bibliotecas do motor mudaram na atualização -> npm ci em $SKILL/motor"
   elif [ $INSTALAR -eq 1 ]; then
     inst "Bibliotecas do motor de animação (npm, ~320 MB)"
     (cd "$SKILL/motor" && npm ci --no-audit --no-fund >/dev/null 2>&1 || npm install --no-audit --no-fund >/dev/null 2>&1) \
