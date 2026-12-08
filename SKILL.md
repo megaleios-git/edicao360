@@ -14,6 +14,12 @@ A primeira coisa que você escreve, antes de rodar qualquer comando, é exatamen
 
 > Olá, a paz de Cristo! Vamos começar a editar mais um vídeo abençoado. 🙏
 
+Logo em seguida, confira se há versão nova: `bash "<skill>/scripts/atualizacao.sh"`.
+- **EM_DIA:** diga numa linha curta "Edição 360 versão X, atualizada." e siga.
+- **NOVA:** mostre a versão nova e a lista do que mudou, e pergunte se quer atualizar antes de começar. Com o "sim", rode `bash "<skill>/scripts/atualizacao.sh" --aplicar`. Uma versão nova pode trazer instruções novas: depois de atualizar, leia este arquivo de novo antes de seguir. Com o "não", siga na versão atual.
+- **SEM_ACESSO:** siga normalmente; só avise numa linha que não deu para conferir atualizações (sem internet ou sem permissão no repositório).
+- **ALTERADA:** não force nada; avise que os arquivos da skill foram mudados neste computador e siga na versão atual.
+
 Depois disso siga para o passo 1.
 
 `<skill>` é a pasta deste arquivo. `PY` é `~/.edicao-360/venv/bin/python` e `ED` é `PY <skill>/scripts/edicao.py`.
@@ -98,7 +104,7 @@ Antes de renderizar, confira o espaço livre: `df -h ~`. Se houver menos de 8 GB
 
 ## Atualizar
 
-Se pedirem para atualizar a Edição 360, rode `git -C "<skill>" pull` e depois `bash "<skill>/scripts/verificar.sh"` (uma versão nova pode precisar de bibliotecas novas).
+Se pedirem para atualizar a Edição 360, rode `bash "<skill>/scripts/atualizacao.sh" --aplicar` e depois `bash "<skill>/scripts/verificar.sh"` (uma versão nova pode precisar de bibliotecas novas). O repositório é privado: sem permissão de leitura nele, a atualização responde SEM_ACESSO; nesse caso, explique que quem distribui a skill precisa liberar o acesso (usuário do GitHub ou chave de acesso do computador).
 
 ## Regras
 

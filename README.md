@@ -62,6 +62,10 @@ Você aprova, tira ou muda o que quiser, e só então a edição começa.
 
 ## Instalação
 
+> 🔒 **Repositório privado.** Para instalar é preciso ter acesso liberado por quem distribui a skill, de uma destas formas:
+> - **Usuário do GitHub:** você recebe um convite com acesso de leitura e faz login uma vez no computador (`gh auth login`).
+> - **Chave de acesso do computador** (sem conta no GitHub): o agente gera uma chave no seu Mac (`ssh-keygen -t ed25519 -f ~/.ssh/edicao360`) e você envia a parte pública (`~/.ssh/edicao360.pub`) para quem distribui. Ela é cadastrada como *deploy key*, só de leitura, e a instalação usa o endereço `git@github.com:megaleios-git/edicao360.git`.
+
 **Pelo seu agente de IA** (o que roda skills no seu computador), peça:
 
 > Instala a skill de https://github.com/megaleios-git/edicao360
@@ -98,9 +102,20 @@ bash scripts/verificar.sh --instalar  # instala o que falta (menos o Homebrew)
 - Internet (para instalar, buscar o texto da ACF e carregar as fontes)
 - Uns 8 GB livres para editar uma aula de 25 minutos
 
-## Para atualizar
+## Atualizações
 
-Peça ao seu agente *"atualiza a edição 360"*, ou rode `git pull` na pasta da skill.
+A cada edição, logo depois da saudação, a skill confere se existe versão nova e mostra o que mudou:
+
+> Há uma versão nova da Edição 360 (1.2.0, você tem a 1.1.0). O que mudou: …
+> Quer atualizar antes de começar?
+
+Se você disser que sim, ela baixa a versão nova e segue. Para atualizar a qualquer momento, peça *"atualiza a edição 360"* ou rode:
+
+```bash
+bash scripts/atualizacao.sh --aplicar
+```
+
+A versão instalada está no arquivo `VERSAO`. Se o acesso ao repositório for retirado, a cópia instalada continua funcionando, mas deixa de receber versões novas.
 
 ## Por dentro
 
@@ -109,6 +124,7 @@ edicao-360/
 ├── SKILL.md              o passo a passo que o agente segue
 ├── scripts/
 │   ├── verificar.sh      confere e instala as dependências
+│   ├── atualizacao.sh    confere e aplica versões novas
 │   └── edicao.py         transcrever · aula · zooms · tabela · camadas · montar · quadros
 ├── motor/                projeto Remotion: pergaminho de versículo e cartão lateral
 ├── vinhetas/             abertura (7,5 s) e encerramento (20 s) da série
