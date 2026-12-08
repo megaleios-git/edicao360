@@ -62,7 +62,7 @@ Você aprova, tira ou muda o que quiser, e só então a edição começa.
 
 ## Instalação
 
-> 🔒 **Repositório privado.** Para instalar é preciso ter acesso liberado por quem distribui a skill, de uma destas formas:
+> 🔒 **Se o repositório estiver privado**, é preciso ter acesso liberado por quem distribui a skill, de uma destas formas:
 > - **Usuário do GitHub:** você recebe um convite com acesso de leitura e faz login uma vez no computador (`gh auth login`).
 > - **Chave de acesso do computador** (sem conta no GitHub): o agente gera uma chave no seu Mac (`ssh-keygen -t ed25519 -f ~/.ssh/edicao360`) e você envia a parte pública (`~/.ssh/edicao360.pub`) para quem distribui. Ela é cadastrada como *deploy key*, só de leitura, e a instalação usa o endereço `git@github.com:megaleios-git/edicao360.git`.
 

@@ -104,7 +104,7 @@ Antes de renderizar, confira o espaço livre: `df -h ~`. Se houver menos de 8 GB
 
 ## Atualizar
 
-Se pedirem para atualizar a Edição 360, rode `bash "<skill>/scripts/atualizacao.sh" --aplicar` e depois `bash "<skill>/scripts/verificar.sh"` (uma versão nova pode precisar de bibliotecas novas). O repositório é privado: sem permissão de leitura nele, a atualização responde SEM_ACESSO; nesse caso, explique que quem distribui a skill precisa liberar o acesso (usuário do GitHub ou chave de acesso do computador).
+Se pedirem para atualizar a Edição 360, rode `bash "<skill>/scripts/atualizacao.sh" --aplicar` e depois `bash "<skill>/scripts/verificar.sh"` (uma versão nova pode precisar de bibliotecas novas). Se o repositório estiver privado e este computador não tiver permissão de leitura nele, a atualização responde SEM_ACESSO; nesse caso, explique que quem distribui a skill precisa liberar o acesso (usuário do GitHub ou chave de acesso do computador).
 
 ## Regras
 
