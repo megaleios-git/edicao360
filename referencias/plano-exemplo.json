@@ -1,0 +1,163 @@
+{
+ "nome": "teste-jornada-365",
+ "videos": [
+  {
+   "arquivo": "/Users/voce/Videos/Aula 1/Teste-001.mp4",
+   "ini": 4.3,
+   "fim": 192.9
+  },
+  {
+   "arquivo": "/Users/voce/Videos/Aula 1/Teste final-002.mp4",
+   "ini": 1.55,
+   "fim": 180.3
+  }
+ ],
+ "notas_cortes": "Parte 1 começa em \"Gênesis é maravilhoso\" (corta a frase pela metade do começo) e termina em \"Isso é muito importante.\". Parte 2 começa em \"E tem um detalhe\" e termina logo após \"Deus te abençoe, até lá, se Deus quiser.\" (corta a vinheta que vinha depois).",
+ "rosto": [
+  0.495,
+  0.38
+ ],
+ "versos": [
+  {
+   "ini": 8.3,
+   "fim": 21.0,
+   "ref": "Gênesis 1:1",
+   "texto": "No princípio criou Deus os céus e a terra."
+  },
+  {
+   "ini": 104.5,
+   "fim": 112.5,
+   "ref": "Colossenses 1:17",
+   "texto": "E ele é antes de todas as coisas, e todas as coisas subsistem por ele."
+  }
+ ],
+ "cartoes": [
+  {
+   "fala": "esse copo existe porque alguém fez… mas Deus não existe, Deus é",
+   "ini": 72.2,
+   "fim": 99.5,
+   "titulo": "EXISTE PORQUE ALGUÉM FEZ",
+   "tt": 75.0,
+   "itens": [
+    {
+     "texto": "O copo",
+     "icone": "copo",
+     "t": 72.6,
+     "sub": "alguém fez",
+     "ts": 75.4
+    },
+    {
+     "texto": "A Bíblia",
+     "icone": "biblia",
+     "t": 80.3,
+     "sub": "alguém fez",
+     "ts": 83.4
+    },
+    {
+     "texto": "A mesa",
+     "icone": "mesa",
+     "t": 84.9,
+     "sub": "alguém fez",
+     "ts": 88.8
+    }
+   ],
+   "final": {
+    "pre": "mas",
+    "texto": "DEUS É",
+    "sub": "ninguém fez o Senhor",
+    "t": 95.4,
+    "ts": 97.1
+   }
+  },
+  {
+   "fala": "Poli, poli são vários. Teísmo, deuses",
+   "ini": 124.7,
+   "fim": 136.2,
+   "titulo": "POLITEÍSMO",
+   "tt": 125.2,
+   "itens": [
+    {
+     "texto": "POLI",
+     "sub": "= vários",
+     "t": 128.3,
+     "ts": 129.7
+    },
+    {
+     "texto": "TEÍSMO",
+     "sub": "= deuses",
+     "t": 130.4,
+     "ts": 131.1
+    }
+   ],
+   "final": {
+    "pre": "a crença em",
+    "texto": "VÁRIOS DEUSES",
+    "t": 132.9
+   }
+  },
+  {
+   "fala": "O sol não é Deus, a lua não é Deus… existe um único Deus",
+   "ini": 144.0,
+   "fim": 155.7,
+   "titulo": "NÃO É DEUS",
+   "tt": 144.3,
+   "itens": [
+    {
+     "texto": "O Sol",
+     "icone": "sol",
+     "t": 144.5,
+     "risca": 145.0
+    },
+    {
+     "texto": "A Lua",
+     "icone": "lua",
+     "t": 145.9,
+     "risca": 146.4
+    },
+    {
+     "texto": "Deus do mar",
+     "icone": "mar",
+     "t": 148.4,
+     "risca": 149.2
+    },
+    {
+     "texto": "Deus da terra",
+     "icone": "terra",
+     "t": 149.7,
+     "risca": 150.2
+    }
+   ],
+   "final": {
+    "texto": "UM ÚNICO DEUS",
+    "sub": "criador de todas as coisas",
+    "t": 152.0,
+    "ts": 153.9
+   }
+  },
+  {
+   "fala": "tentaram se cobrir com folhas… mas Deus fez vestimentas… é Deus quem providencia uma cobertura",
+   "ini": 203.3,
+   "fim": 224.2,
+   "titulo": "A COBERTURA",
+   "itens": [
+    {
+     "texto": "FOLHAS",
+     "sub": "o homem",
+     "t": 203.7,
+     "ts": 204.4
+    },
+    {
+     "texto": "VESTES",
+     "sub": "Deus",
+     "t": 208.2,
+     "ts": 208.7
+    }
+   ],
+   "final": {
+    "pre": "Deus providencia a",
+    "texto": "COBERTURA",
+    "t": 221.9
+   }
+  }
+ ]
+}

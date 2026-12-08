@@ -1,0 +1,20 @@
+{
+  "name": "edicao-360-motor",
+  "private": true,
+  "description": "Camadas da Edição 360 (pergaminho de versículo e cartão lateral) em Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "checar": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/google-fonts": "4.0.544",
+    "remotion": "4.0.544",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
